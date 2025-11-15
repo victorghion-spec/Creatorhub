@@ -2,23 +2,13 @@
 
 ## ⚡ Fazer Upload para GitHub AGORA
 
-Execute este comando no PowerShell:
+**Seu repositório:** https://github.com/victorghion-spec/Creatorhub.git
 
-```powershell
-C:\CreatorHub\push-github.bat
-```
-
-Quando pedir:
-- **Usuário do GitHub:** seu_usuario
-- **Nome do repositório:** creatorhub (ou outro nome)
-
-**OU manualmente:**
+✅ Código já foi para lá! Execute para verificar:
 
 ```powershell
 cd C:\CreatorHub
-git remote add origin https://github.com/SEU_USUARIO/creatorhub.git
-git branch -M main
-git push -u origin main
+git push
 ```
 
 ---
@@ -95,7 +85,7 @@ R: 24-48 horas geralmente
 R: Sim! Use "Testes internos" → "Testes abertos" → "Produção"
 
 **P: Posso usar meu email atual para Play Console?**
-R: Sim, use `victor.ghion2@gmail.com`
+R: Sim, use `victor.ghion@uscsonline.com.br`
 
 ---
 
@@ -108,6 +98,16 @@ R: Sim, use `victor.ghion2@gmail.com`
 5️⃣ **Dia 5:** Enviar para testes internos
 6️⃣ **Dia 6:** Enviar para revisão
 7️⃣ **Dia 8:** App publicado! 🎉
+
+---
+
+---
+
+## 🔗 Seu Repositório
+
+**GitHub:** https://github.com/victorghion-spec/Creatorhub.git
+
+✅ Código já foi para lá!
 
 ---
 

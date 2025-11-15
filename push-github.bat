@@ -10,9 +10,8 @@ echo     CREATORHUB - GITHUB PUSH
 echo ========================================
 echo.
 
-REM Usuário GitHub configurado
-set GITHUB_USER=victorghion-spec
-set REPO_NAME=creatorhub
+REM Repositório GitHub configurado
+set GITHUB_URL=https://github.com/victorghion-spec/Creatorhub.git
 
 REM Verificar se o repositório remote já existe
 git remote | findstr /i "origin" >nul
@@ -22,7 +21,7 @@ if %errorlevel%==0 (
 ) else (
     echo.
     echo [CONFIGURANDO] Remote origin...
-    git remote add origin https://github.com/%GITHUB_USER%/%REPO_NAME%.git
+    git remote add origin %GITHUB_URL%
 )
 
 REM Renomear branch para main (se necessário)
@@ -45,7 +44,7 @@ if %errorlevel%==0 (
     echo.
     echo ========================================
     echo ✓ SUCESSO! Código enviado para:
-    echo https://github.com/%GITHUB_USER%/%REPO_NAME%
+    echo %GITHUB_URL%
     echo ========================================
 ) else (
     echo.
