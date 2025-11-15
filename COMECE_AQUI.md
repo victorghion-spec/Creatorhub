@@ -112,7 +112,7 @@ R: Sim, use `victor.ghion2@gmail.com`
 ---
 
 **Criado:** 15 de novembro de 2025
-**Seu Email:** victor.ghion2@gmail.com
-**Seu GitHub:** https://github.com/SEU_USUARIO
+**Seu Email:** victor.ghion@uscsonline.com.br
+**Seu GitHub:** https://github.com/victorghion-spec
 
 Boa sorte! 🚀

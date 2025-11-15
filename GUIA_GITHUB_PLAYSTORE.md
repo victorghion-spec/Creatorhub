@@ -16,20 +16,13 @@ Após criar o repositório, o GitHub mostrará os comandos. No seu PowerShell:
 ```powershell
 cd C:\CreatorHub
 
-# Adicionar remote (substitua SEU_USUARIO pelo seu usuário do GitHub)
-git remote add origin https://github.com/SEU_USUARIO/creatorhub.git
+# Adicionar remote
+git remote add origin https://github.com/victorghion-spec/creatorhub.git
 
 # Renomear branch para main (se necessário)
 git branch -M main
 
 # Fazer upload
-git push -u origin main
-```
-
-**Exemplo completo:**
-```powershell
-git remote add origin https://github.com/victor-ghion/creatorhub.git
-git branch -M main
 git push -u origin main
 ```
 
@@ -224,4 +217,5 @@ jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 ^
 ---
 
 **Criado em:** 15 de novembro de 2025
-**Email:** victor.ghion2@gmail.com
+**Email:** victor.ghion@uscsonline.com.br
+**Usuário GitHub:** victorghion-spec

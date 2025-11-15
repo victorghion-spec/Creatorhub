@@ -10,11 +10,9 @@ echo     CREATORHUB - GITHUB PUSH
 echo ========================================
 echo.
 
-REM Pedir informações do usuário
-set /p GITHUB_USER="Digite seu usuário do GitHub: "
-set /p REPO_NAME="Digite o nome do repositório (padrão: creatorhub): "
-
-if "%REPO_NAME%"=="" set REPO_NAME=creatorhub
+REM Usuário GitHub configurado
+set GITHUB_USER=victorghion-spec
+set REPO_NAME=creatorhub
 
 REM Verificar se o repositório remote já existe
 git remote | findstr /i "origin" >nul
