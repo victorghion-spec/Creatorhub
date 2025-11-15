@@ -1,0 +1,65 @@
+═══════════════════════════════════════════════════════════════════
+  COMO CRIAR O INSTALADOR DO CREATORHUB - RESUMO RÁPIDO
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO A PASSO SIMPLIFICADO:
+
+1. GERAR GUID ÚNICO
+   ──────────────────────────────────────────────────────────────
+   • Acesse: https://www.guidgenerator.com/
+   • Clique em "Generate GUID"
+   • Copie o GUID (exemplo: B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D)
+   • Abra: C:\CreatorHub\setup.iss
+   • Encontre a linha: AppId={{B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D}}
+   • Substitua pelo SEU GUID (mantenha as chaves {{}})
+
+2. GERAR EXECUTÁVEL
+   ──────────────────────────────────────────────────────────────
+   • Abra PowerShell
+   • Execute: cd C:\CreatorHub
+   • Execute: .\gerar-executavel.ps1
+   • Escolha PKG ou Electron quando perguntado
+   • Aguarde o processo (pode levar alguns minutos)
+   • Verifique se criou: dist\CreatorHub.exe
+
+3. COMPILAR INSTALADOR
+   ──────────────────────────────────────────────────────────────
+   • Abra o Inno Setup Compiler
+   • File > Open > C:\CreatorHub\setup.iss
+   • Build > Compile (ou F9)
+   • Aguarde a compilação
+   • Instalador será criado em: installer\CreatorHub-Setup.exe
+
+═══════════════════════════════════════════════════════════════════
+
+✅ VERIFICAÇÕES ANTES DE COMPILAR:
+
+[ ] GUID foi gerado e configurado no setup.iss
+[ ] Executável existe em: dist\CreatorHub.exe
+[ ] Ícone existe em: Logo_Creator_Hub.ico
+[ ] Script setup.iss está sem erros
+
+═══════════════════════════════════════════════════════════════════
+
+❓ PROBLEMAS COMUNS:
+
+ERRO: "Source file not found"
+→ Execute: .\gerar-executavel.ps1 primeiro
+
+ERRO: "SetupIconFile not found"
+→ Verifique se Logo_Creator_Hub.ico está em C:\CreatorHub
+
+ERRO: "Invalid GUID format"
+→ Use o formato: {{XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}}
+
+ÍCONE NÃO APARECE
+→ Verifique se o .ico tem múltiplas resoluções (16x16, 32x32, etc)
+
+═══════════════════════════════════════════════════════════════════
+
+📖 PARA DETALHES COMPLETOS:
+Consulte: GUIA_INNO_SETUP.md
+
+═══════════════════════════════════════════════════════════════════
+
+

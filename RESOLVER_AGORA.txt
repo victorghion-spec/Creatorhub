@@ -1,0 +1,95 @@
+═══════════════════════════════════════════════════════════════════
+  🚨 SOLUÇÃO RÁPIDA - "Atalho Não Encontrado"
+═══════════════════════════════════════════════════════════════════
+
+O erro acontece porque o executável ainda não foi gerado.
+
+═══════════════════════════════════════════════════════════════════
+
+✅ PASSO A PASSO PARA RESOLVER:
+
+1️⃣  GERAR O EXECUTÁVEL
+   ──────────────────────────────────────────────────────────────
+   • Abra PowerShell
+   • Digite e pressione Enter:
+   
+     cd C:\CreatorHub
+   
+   • Digite e pressione Enter:
+   
+     .\gerar-executavel.ps1
+   
+   • Escolha PKG quando perguntado (digite S)
+   • AGUARDE alguns minutos (pode demorar)
+   • Verifique se o arquivo foi criado em:
+     C:\CreatorHub\dist\CreatorHub.exe
+
+2️⃣  EDITAR O SETUP.ISS
+   ──────────────────────────────────────────────────────────────
+   • Abra o arquivo: C:\CreatorHub\setup.iss
+   • Procure a linha 94
+   • REMOVA o ponto-e-vírgula (;) do início da linha:
+   
+     ANTES:  ; Source: "C:\CreatorHub\dist\CreatorHub.exe"; ...
+     DEPOIS: Source: "C:\CreatorHub\dist\CreatorHub.exe"; ...
+   
+   • Procure a linha ~116 (Ícone no Menu Iniciar)
+   • REMOVA o ; do início da linha:
+   
+     ANTES:  ; Name: "{group}\CreatorHub"; Filename: ...
+     DEPOIS: Name: "{group}\CreatorHub"; Filename: ...
+   
+   • Procure a linha ~118 (Ícone Desktop)
+   • REMOVA o ; do início da linha:
+   
+     ANTES:  ; Name: "{autodesktop}\CreatorHub"; ...
+     DEPOIS: Name: "{autodesktop}\CreatorHub"; ...
+   
+   • Procure a linha ~128 (Executar após instalação)
+   • REMOVA o ; do início da linha:
+   
+     ANTES:  ; Filename: "{app}\CreatorHub.exe"; ...
+     DEPOIS: Filename: "{app}\CreatorHub.exe"; ...
+
+3️⃣  RECOMPILAR O INSTALADOR
+   ──────────────────────────────────────────────────────────────
+   • Abra o Inno Setup Compiler
+   • File > Open > C:\CreatorHub\setup.iss
+   • Build > Compile (ou pressione F9)
+   • Aguarde "Compile succeeded"
+
+4️⃣  DESINSTALAR A VERSÃO ANTIGA
+   ──────────────────────────────────────────────────────────────
+   • Painel de Controle > Programas
+   • Encontre "CreatorHub"
+   • Clique em "Desinstalar"
+
+5️⃣  INSTALAR A NOVA VERSÃO
+   ──────────────────────────────────────────────────────────────
+   • Execute: C:\CreatorHub\installer\CreatorHub-Setup.exe
+   • Siga o assistente de instalação
+   • O programa deve abrir automaticamente após instalar
+
+═══════════════════════════════════════════════════════════════════
+
+🔍 VERIFICAÇÃO:
+
+Depois de instalar, verifique se o arquivo existe:
+• Vá até: C:\Program Files\CreatorHub\CreatorHub.exe
+• Se o arquivo existir, está tudo certo!
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️  PROBLEMAS?
+
+• Se o gerar-executavel.ps1 não funcionar:
+  → Verifique se Node.js está instalado
+  → Execute: node --version
+
+• Se o Inno Setup der erro:
+  → Verifique se todas as linhas foram descomentadas corretamente
+  → Verifique se o executável existe em C:\CreatorHub\dist\CreatorHub.exe
+
+═══════════════════════════════════════════════════════════════════
+
+

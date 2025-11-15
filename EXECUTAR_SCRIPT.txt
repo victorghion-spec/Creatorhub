@@ -1,0 +1,71 @@
+═══════════════════════════════════════════════════════════════════
+  🚀 COMO EXECUTAR O SCRIPT NO WINDOWS
+═══════════════════════════════════════════════════════════════════
+
+❌ ERRO: Git Bash não executa scripts PowerShell!
+
+✅ SOLUÇÃO: Use PowerShell do Windows
+
+═══════════════════════════════════════════════════════════════════
+
+📋 MÉTODO 1: PowerShell (RECOMENDADO)
+────────────────────────────────────────────────────────────
+
+1. Pressione: Windows + R
+2. Digite: powershell
+3. Pressione: Enter
+4. Execute:
+
+   cd C:\CreatorHub
+   .\gerar-executavel-electron.ps1
+
+═══════════════════════════════════════════════════════════════════
+
+📋 MÉTODO 2: Terminal do VS Code
+────────────────────────────────────────────────────────────
+
+1. Abra o VS Code
+2. Pressione: Ctrl + ` (abre terminal)
+3. Certifique-se que o terminal está em PowerShell (não Git Bash)
+4. Execute:
+
+   cd C:\CreatorHub
+   .\gerar-executavel-electron.ps1
+
+═══════════════════════════════════════════════════════════════════
+
+📋 MÉTODO 3: Botão Direito no Arquivo
+────────────────────────────────────────────────────────────
+
+1. Abra o Windows Explorer
+2. Navegue até: C:\CreatorHub
+3. Clique com botão DIREITO em: gerar-executavel-electron.ps1
+4. Clique em: "Executar com PowerShell"
+5. Aguarde o processo
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️  SE DER ERRO "Execution Policy"
+────────────────────────────────────────────────────────────
+
+Execute no PowerShell como Administrador:
+
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+Depois execute o script novamente.
+
+═══════════════════════════════════════════════════════════════════
+
+💡 DICA: Verificar se está no PowerShell correto
+
+No PowerShell você verá:
+PS C:\CreatorHub>
+
+No Git Bash você verá:
+victo@DESKTOP-0G4EVCG MINGW64 /c/CreatorHub
+
+Use PowerShell para scripts .ps1!
+
+═══════════════════════════════════════════════════════════════════
+
+

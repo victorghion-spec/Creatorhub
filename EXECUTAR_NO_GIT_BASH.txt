@@ -1,0 +1,63 @@
+═══════════════════════════════════════════════════════════════════
+  🐧 COMO EXECUTAR NO GIT BASH
+═══════════════════════════════════════════════════════════════════
+
+✅ AGORA TEM SCRIPT BASH!
+
+═══════════════════════════════════════════════════════════════════
+
+📋 OPÇÃO 1: Usar Script Bash (NOVO)
+────────────────────────────────────────────────────────────
+
+No Git Bash, execute:
+
+cd /c/CreatorHub
+chmod +x gerar-executavel.sh
+./gerar-executavel.sh
+
+OU simplesmente:
+
+cd /c/CreatorHub
+bash gerar-executavel.sh
+
+═══════════════════════════════════════════════════════════════════
+
+📋 OPÇÃO 2: Executar Comandos NPM Diretamente
+────────────────────────────────────────────────────────────
+
+No Git Bash, execute um por um:
+
+cd /c/CreatorHub
+
+npm install
+npm install --save-dev electron electron-builder
+npm run build
+npm run electron-pack
+
+Se der erro, copie o executável manualmente:
+cp dist-electron/CreatorHub-1.0.0-win-x64/CreatorHub.exe dist/
+
+═══════════════════════════════════════════════════════════════════
+
+📋 OPÇÃO 3: Abrir PowerShell (Mais Fácil)
+────────────────────────────────────────────────────────────
+
+No Git Bash, execute:
+
+powershell.exe
+
+Depois no PowerShell:
+
+cd C:\CreatorHub
+.\gerar-executavel-electron.ps1
+
+═══════════════════════════════════════════════════════════════════
+
+💡 DICA: Caminhos no Git Bash
+
+Windows: C:\CreatorHub
+Git Bash: /c/CreatorHub (ou /c/Users/victo/...)
+
+═══════════════════════════════════════════════════════════════════
+
+

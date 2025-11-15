@@ -1,0 +1,86 @@
+═══════════════════════════════════════════════════════════════════
+  🔧 CORRIGIR ÍCONE NA ÁREA DE TRABALHO
+═══════════════════════════════════════════════════════════════════
+
+✅ JÁ CORRIGI O CÓDIGO!
+
+Agora siga estes passos:
+
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO A PASSO:
+
+1️⃣  VERIFICAR O SETUP.ISS
+   ──────────────────────────────────────────────────────────────
+   • Abra: C:\CreatorHub\setup.iss
+   • Verifique se as linhas 119 e 121 estão SEM o ponto-e-vírgula (;)
+   
+   Linha 119 deve estar assim:
+   Name: "{group}\CreatorHub"; Filename: "{app}\CreatorHub.exe"; ...
+   
+   Linha 121 deve estar assim:
+   Name: "{autodesktop}\CreatorHub"; Filename: "{app}\CreatorHub.exe"; ...
+
+2️⃣  RECOMPILAR O INSTALADOR
+   ──────────────────────────────────────────────────────────────
+   • Abra o Inno Setup Compiler
+   • File > Open > C:\CreatorHub\setup.iss
+   • Build > Compile (F9)
+   • Aguarde: "Compile succeeded"
+
+3️⃣  REINSTALAR
+   ──────────────────────────────────────────────────────────────
+   • Desinstale a versão anterior: Painel de Controle > Programas
+   • Execute o novo instalador: C:\CreatorHub\installer\CreatorHub-Setup.exe
+   • Durante a instalação, MARQUE a opção:
+     ☑ Criar um ícone na área de trabalho
+   • Complete a instalação
+
+4️⃣  VERIFICAR
+   ──────────────────────────────────────────────────────────────
+   • Vá até a área de trabalho
+   • Procure o ícone "CreatorHub"
+   • Deve ter o ícone personalizado (Logo_Creator_Hub.ico)
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️  IMPORTANTE:
+
+• O ícone na área de trabalho só é criado se você MARCAR a opção
+  durante a instalação!
+
+• Se você já instalou, precisa:
+  1. Desinstalar a versão antiga
+  2. Recompilar o instalador
+  3. Reinstalar MARCANDO a opção de desktop
+
+═══════════════════════════════════════════════════════════════════
+
+🔍 SE AINDA NÃO APARECER:
+
+1. Verifique se o arquivo existe:
+   C:\Program Files\CreatorHub\Logo_Creator_Hub.ico
+
+2. Verifique se o executável existe:
+   C:\Program Files\CreatorHub\CreatorHub.exe
+
+3. Tente criar manualmente:
+   • Botão direito na área de trabalho > Novo > Atalho
+   • Digite: C:\Program Files\CreatorHub\CreatorHub.exe
+   • Nome: CreatorHub
+   • Botão direito no atalho > Propriedades
+   • Clique em "Alterar ícone"
+   • Navegue até: C:\Program Files\CreatorHub\Logo_Creator_Hub.ico
+
+═══════════════════════════════════════════════════════════════════
+
+💡 O QUE FOI CORRIGIDO:
+
+✅ Linha 119: Ícone Menu Iniciar - descomentado
+✅ Linha 121: Ícone Desktop - descomentado e ajustado
+✅ Linha 71: Task desktopicon - marcado como "checkedonce" 
+   (aparece marcado por padrão durante instalação)
+
+═══════════════════════════════════════════════════════════════════
+
+

@@ -1,0 +1,76 @@
+═══════════════════════════════════════════════════════════════════
+  🆔 COMO GERAR E COLOCAR O GUID NO SETUP.ISS
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO A PASSO:
+
+1️⃣  GERAR UM GUID ÚNICO
+   ──────────────────────────────────────────────────────────────
+   • Acesse: https://www.guidgenerator.com/
+   • Clique em "Generate GUID" (ou "Generate New GUID")
+   • Você verá algo como:
+   
+     B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D
+   
+   • COPIE APENAS O CÓDIGO (sem chaves {})
+   • Exemplo: B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D
+
+2️⃣  ABRIR O ARQUIVO SETUP.ISS
+   ──────────────────────────────────────────────────────────────
+   • Abra: C:\CreatorHub\setup.iss
+   • Procure a linha 16:
+   
+     AppId={{B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D}}
+
+3️⃣  SUBSTITUIR O GUID
+   ──────────────────────────────────────────────────────────────
+   • SUBSTITUA este GUID:
+     B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D
+   
+   • PELO SEU GUID gerado (exemplo):
+     A1B2C3D4-E5F6-7890-ABCD-EF1234567890
+   
+   • MANTENHA as chaves {{}} ao redor!
+   • Resultado final:
+     AppId={{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}}
+
+═══════════════════════════════════════════════════════════════════
+
+📍 LOCALIZAÇÃO NO ARQUIVO:
+
+Linha 16 do setup.iss:
+
+[Setup]
+AppId={{SEU_GUID_AQUI}}
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️  IMPORTANTE:
+
+• Cada aplicativo DEVE ter um GUID único
+• NÃO use o GUID de exemplo (B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D)
+• Gere um NOVO GUID para seu aplicativo
+• MANTENHA as chaves {{}} ao redor do GUID
+
+═══════════════════════════════════════════════════════════════════
+
+📝 EXEMPLO COMPLETO:
+
+ANTES (exemplo):
+AppId={{B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D}}
+
+DEPOIS (seu GUID):
+AppId={{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}}
+
+═══════════════════════════════════════════════════════════════════
+
+🔗 LINKS ÚTEIS:
+
+Gerar GUID:
+https://www.guidgenerator.com/
+
+Ou use PowerShell:
+[guid]::NewGuid().ToString()
+
+═══════════════════════════════════════════════════════════════════
+

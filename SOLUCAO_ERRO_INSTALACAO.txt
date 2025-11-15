@@ -1,0 +1,69 @@
+═══════════════════════════════════════════════════════════════════
+  SOLUÇÃO PARA ERRO: "Unable to execute file: CreatorHub.exe"
+═══════════════════════════════════════════════════════════════════
+
+❌ PROBLEMA:
+O instalador foi instalado mas o arquivo CreatorHub.exe não foi 
+incluído porque ele ainda não foi gerado.
+
+═══════════════════════════════════════════════════════════════════
+
+✅ SOLUÇÃO - PASSO A PASSO:
+
+1. GERAR O EXECUTÁVEL
+   ──────────────────────────────────────────────────────────────
+   • Abra PowerShell
+   • Execute: cd C:\CreatorHub
+   • Execute: .\gerar-executavel.ps1
+   • Escolha PKG ou Electron quando perguntado
+   • Aguarde o processo completar
+   • Verifique se o arquivo foi criado: C:\CreatorHub\dist\CreatorHub.exe
+
+2. EDITAR O SETUP.ISS
+   ──────────────────────────────────────────────────────────────
+   • Abra: C:\CreatorHub\setup.iss
+   • Na linha 94, DESCOMENTE (remova o ;):
+     Source: "C:\CreatorHub\dist\CreatorHub.exe"; DestDir: "{app}"; Flags: ignoreversion
+   
+   • Na seção [Icons] (linha ~111), DESCOMENTE as linhas:
+     Name: "{group}\CreatorHub"; Filename: "{app}\CreatorHub.exe"; ...
+     Name: "{autodesktop}\CreatorHub"; Filename: "{app}\CreatorHub.exe"; ...
+     Name: "{userappdata}\..."; Filename: "{app}\CreatorHub.exe"; ...
+   
+   • Na seção [Run] (linha ~124), DESCOMENTE:
+     Filename: "{app}\CreatorHub.exe"; Description: ...
+
+3. RECOMPILAR O INSTALADOR
+   ──────────────────────────────────────────────────────────────
+   • Abra o Inno Setup Compiler
+   • File > Open > C:\CreatorHub\setup.iss
+   • Build > Compile (ou F9)
+   • Aguarde a compilação
+
+4. REINSTALAR
+   ──────────────────────────────────────────────────────────────
+   • Desinstale a versão anterior: Painel de Controle > Programas
+   • Execute o novo instalador: C:\CreatorHub\installer\CreatorHub-Setup.exe
+   • Instale normalmente
+
+═══════════════════════════════════════════════════════════════════
+
+📋 CHECKLIST RÁPIDO:
+
+[ ] Executável gerado: C:\CreatorHub\dist\CreatorHub.exe
+[ ] Linha 94 descomentada (Source do executável)
+[ ] Ícones descomentados na seção [Icons]
+[ ] Ação [Run] descomentada
+[ ] Instalador recompilado
+[ ] Versão antiga desinstalada
+[ ] Novo instalador executado
+
+═══════════════════════════════════════════════════════════════════
+
+💡 DICA:
+Se você já gerou o executável mas esqueceu de descomentar as 
+linhas, basta editar o setup.iss, descomentar e recompilar.
+
+═══════════════════════════════════════════════════════════════════
+
+

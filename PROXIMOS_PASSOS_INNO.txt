@@ -1,0 +1,118 @@
+═══════════════════════════════════════════════════════════════════
+  📦 PRÓXIMOS PASSOS NO INNO SETUP
+═══════════════════════════════════════════════════════════════════
+
+✅ Você já tem o script setup.iss criado!
+Agora precisa fazer algumas coisas:
+
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO 1: Verificar se o executável foi gerado
+────────────────────────────────────────────────────────────
+
+Antes de criar o instalador, você PRECISA ter o executável:
+C:\CreatorHub\dist\CreatorHub.exe
+
+Se NÃO existe, você precisa gerar primeiro:
+• Execute: .\gerar-executavel-electron.ps1 (PowerShell)
+• Ou: bash gerar-executavel.sh (Git Bash)
+• Aguarde o processo completar
+
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO 2: Editar o setup.iss
+────────────────────────────────────────────────────────────
+
+Abra o arquivo: C:\CreatorHub\setup.iss
+
+Você precisa DESCOMENTAR (remover o ponto-e-vírgula ;) estas linhas:
+
+✅ LINHA 94 - Executável principal:
+   ANTES:  ; Source: "C:\CreatorHub\dist\CreatorHub.exe"; ...
+   DEPOIS: Source: "C:\CreatorHub\dist\CreatorHub.exe"; ...
+
+✅ LINHA 119 - Ícone Menu Iniciar:
+   ANTES:  ; Name: "{group}\CreatorHub"; ...
+   DEPOIS: Name: "{group}\CreatorHub"; ...
+
+✅ LINHA 121 - Ícone Desktop:
+   ANTES:  ; Name: "{autodesktop}\CreatorHub"; ...
+   DEPOIS: Name: "{autodesktop}\CreatorHub"; ...
+
+✅ LINHA 131 - Executar após instalação:
+   ANTES:  ; Filename: "{app}\CreatorHub.exe"; ...
+   DEPOIS: Filename: "{app}\CreatorHub.exe"; ...
+
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO 3: Gerar GUID Único (SE AINDA NÃO FEZ)
+────────────────────────────────────────────────────────────
+
+1. Acesse: https://www.guidgenerator.com/
+2. Clique em "Generate GUID"
+3. Copie o GUID (exemplo: B8A9C7D3-4F2E-6A1B-9C8D-5E7F3A2B1C4D)
+4. No setup.iss, linha 16:
+   AppId={{SEU_GUID_AQUI}}
+   (Mantenha as chaves {{}})
+
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO 4: Compilar o Instalador
+────────────────────────────────────────────────────────────
+
+1. Abra o Inno Setup Compiler
+2. File > Open > C:\CreatorHub\setup.iss
+3. Build > Compile (ou pressione F9)
+4. Aguarde a compilação...
+5. Verifique se apareceu: "Compile succeeded"
+
+═══════════════════════════════════════════════════════════════════
+
+📋 PASSO 5: Instalador Gerado
+────────────────────────────────────────────────────────────
+
+Se tudo deu certo, o instalador estará em:
+C:\CreatorHub\installer\CreatorHub-Setup.exe
+
+═══════════════════════════════════════════════════════════════════
+
+✅ CHECKLIST FINAL:
+
+[ ] Executável existe: C:\CreatorHub\dist\CreatorHub.exe
+[ ] Linha 94 descomentada (Source do executável)
+[ ] Linha 119 descomentada (Ícone Menu Iniciar)
+[ ] Linha 121 descomentada (Ícone Desktop)
+[ ] Linha 131 descomentada (Executar após instalação)
+[ ] GUID único configurado (linha 16)
+[ ] Ícone existe: C:\CreatorHub\Logo_Creator_Hub.ico
+[ ] Compilou sem erros
+[ ] Instalador criado: installer\CreatorHub-Setup.exe
+
+═══════════════════════════════════════════════════════════════════
+
+❌ SE DER ERRO:
+
+1. "Source file not found"
+   → Execute: .\gerar-executavel-electron.ps1 primeiro
+
+2. "SetupIconFile not found"
+   → Verifique se Logo_Creator_Hub.ico existe em C:\CreatorHub
+
+3. "Invalid GUID format"
+   → Use o formato: {{XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}}
+
+═══════════════════════════════════════════════════════════════════
+
+💡 DICA:
+
+Se o executável ainda não foi gerado, execute primeiro:
+cd C:\CreatorHub
+.\gerar-executavel-electron.ps1
+
+Ou no Git Bash:
+cd /c/CreatorHub
+bash gerar-executavel.sh
+
+═══════════════════════════════════════════════════════════════════
+
+

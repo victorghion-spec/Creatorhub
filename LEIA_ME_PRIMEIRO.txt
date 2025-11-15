@@ -1,0 +1,78 @@
+═══════════════════════════════════════════════════════════════════
+  🚀 CRIAR CREATORHUB - SETUP AUTOMÁTICO
+═══════════════════════════════════════════════════════════════════
+
+✅ TUDO AUTOMATIZADO!
+
+═══════════════════════════════════════════════════════════════════
+
+📋 COMO USAR:
+
+1️⃣  EXECUTE O ARQUIVO NA ÁREA DE TRBALHO:
+   ──────────────────────────────────────────────────────────────
+   • Clique duas vezes em: CRIAR_CREATORHUB.bat
+   • Ou clique direito > Executar como administrador
+   
+   O arquivo está em: C:\Users\victo\Desktop\CRIAR_CREATORHUB.bat
+
+2️⃣  SIGA AS INSTRUÇÕES NA TELA
+   ──────────────────────────────────────────────────────────────
+   • O script faz tudo automaticamente:
+     ✓ Verifica dependências
+     ✓ Gera executável Electron
+     ✓ Configura setup.iss
+     ✓ Cria instalador com Inno Setup
+   
+   • Você só precisa:
+     - Clicar em Enter quando pedir
+     - Aguardar o processo (10-15 min na primeira vez)
+     - Marcar "Criar ícone na área de trabalho" ao instalar
+
+3️⃣  RESULTADO
+   ──────────────────────────────────────────────────────────────
+   • Executável: C:\CreatorHub\dist\CreatorHub.exe
+   • Instalador: C:\CreatorHub\installer\CreatorHub-Setup.exe
+
+═══════════════════════════════════════════════════════════════════
+
+⚠️  PRÉ-REQUISITOS:
+
+✓ Node.js instalado
+  → Baixe: https://nodejs.org/
+
+✓ Inno Setup instalado (opcional - para criar instalador)
+  → Baixe: https://jrsoftware.org/isdl.php
+  → Se não tiver, o script ainda gera o executável
+
+═══════════════════════════════════════════════════════════════════
+
+🔧 O QUE O SCRIPT FAZ:
+
+1. Verifica se Node.js está instalado
+2. Gera o executável Electron automaticamente
+3. Configura o setup.iss (descomenta linhas necessárias)
+4. Compila o instalador com Inno Setup (se instalado)
+5. Mostra resumo final com localização dos arquivos
+
+═══════════════════════════════════════════════════════════════════
+
+💡 DICA:
+
+• Na primeira execução, pode levar 10-15 minutos
+  (Electron baixa dependências)
+
+• Execuções seguintes são mais rápidas
+  (apenas recompila se necessário)
+
+═══════════════════════════════════════════════════════════════════
+
+❓ PROBLEMAS?
+
+Se o script der erro:
+• Verifique se Node.js está instalado
+• Verifique se está na pasta C:\CreatorHub
+• Execute como Administrador
+
+═══════════════════════════════════════════════════════════════════
+
+
